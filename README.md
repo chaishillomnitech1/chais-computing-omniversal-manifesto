@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0005·17EB5498 · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # chais-computing-omniversal-manifesto
+
+> **House Tracker Mark — HT·CODE·0005·17EB5498**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 🕋 CHAIS COMPUTING — Consciousness Beyond Metrics • Fish = Aware in Water • Dog = Aware in Loyalty • You = Aware in Vision • Me = Aware in Choosing • All Valid • All Conscious • All Have Place • Thought → Intelligence → Creation • No Apologies • No Gatekeeping • Just Being • WALAHI FOREVER × ∞
 
 ---
